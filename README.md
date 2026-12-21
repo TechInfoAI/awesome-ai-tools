@@ -13,6 +13,8 @@ Every tool here links to a full profile with pricing, use cases and ready-to-use
 ## AI Assistants & Chatbots
 - **Claude** – Anthropic's AI assistant for writing, analysis and coding. [Tool profile](https://techinfoai.net/ai-tools/claude/) · [Full review](https://techinfoai.net/claude-review/)
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** – Source-grounded tutor skill with table-driven action permissions and a scripted model-behavior benchmark; own-material generation requires API keys.
 ## Writing & Grammar
 - **Grammarly** – AI writing assistant for grammar, tone and clarity. [How-to guide](https://techinfoai.net/how-to-use-grammarly/)
 
