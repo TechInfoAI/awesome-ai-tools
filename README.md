@@ -13,6 +13,9 @@ Every tool here links to a full profile with pricing, use cases and ready-to-use
 ## AI Assistants & Chatbots
 - **Claude** – Anthropic's AI assistant for writing, analysis and coding. [Tool profile](https://techinfoai.net/ai-tools/claude/) · [Full review](https://techinfoai.net/claude-review/)
 
+- **[Seb AI](https://sebaioffical.lovable.app)** – Free AI chat assistant by Seb AI Inc, no sign-up needed; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, SebImage image generation, API and Seb AI Studio. All models trained by Seb AI Inc.
+
+
 ## Writing & Grammar
 - **Grammarly** – AI writing assistant for grammar, tone and clarity. [How-to guide](https://techinfoai.net/how-to-use-grammarly/)
 
